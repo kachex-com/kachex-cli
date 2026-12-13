@@ -26,6 +26,8 @@ class kachexError(RuntimeError):
 
 
 MAX_SNIPPET_CONTENT_LENGTH = 290_000
+DEFAULT_BASE_URL = "https://api.kachex.com"
+DEFAULT_WEBSITE_URL = "https://kachex.com"
 
 
 class SnippetContentLimitError(kachexError):
@@ -69,7 +71,7 @@ class kachexAuthenticationError(kachexError):
 class _ApiKeyRedirectHandler(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         # Never forward API credentials to a redirect target.
-        raise kachexError("API key requests do not follow redirects; configure final server URL")
+        raise kachexError("API key requests do not follow redirects")
 
 
 def user_state_home() -> Path:
@@ -92,7 +94,7 @@ class kachexClient:
 
     def __init__(
         self,
-        base_url: str,
+        base_url: str = DEFAULT_BASE_URL,
         timeout: float = 30.0,
         *,
         email: str | None = None,
@@ -139,7 +141,7 @@ class kachexClient:
             {"password": password, "code": code},
         )
 
-    def login_from_browser(self, website_url: str, timeout: float = 120.0) -> None:
+    def login_from_browser(self, website_url: str = DEFAULT_WEBSITE_URL, timeout: float = 120.0) -> None:
         """Authorize through browser session and save the returned auth cookie."""
         website = urlparse(website_url)
         if website.scheme not in {"http", "https"} or not website.netloc:

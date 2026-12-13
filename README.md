@@ -35,11 +35,10 @@ Initialize settings before authentication or document commands:
 kachex init
 ```
 
-`init` generates `external-project/kachex.settings.json`. Edit it for kachex server and project settings:
+`init` generates `external-project/kachex.settings.json`. Edit it for project settings:
 
 ```json
 {
-  "server_url": "https://api.kachex.com",
   "workspace_name": "default",
   "document_root": "docs",
   "document_endings": ["md", "txt", "pdf", "docx", "xlsx", "pptx", "csv"],
@@ -49,7 +48,7 @@ kachex init
 }
 ```
 
-`document_endings` selects suffixes without leading dot. PDF files use `pypdf` to extract text; scanned PDFs need OCR before sync. Word (`docx`), Excel (`xlsx`), and PowerPoint (`pptx`) files use MarkItDown and upload as Markdown; CSV files become Markdown tables. Source-file SHA-256 checksums detect changes, including binary documents. `metadata_file` appears after first sync; keep it versioned with project. Authenticated session cookies use `$XDG_STATE_HOME/kachex/sessions/`, or `~/.local/state/kachex/sessions/`, and `%LOCALAPPDATA%\\kachex\\sessions` on Windows. POSIX files use mode `0600`; Windows uses account ACLs. Each kachex server gets separate file.
+`document_endings` selects suffixes without leading dot. PDF files use `pypdf` to extract text; scanned PDFs need OCR before sync. Word (`docx`), Excel (`xlsx`), and PowerPoint (`pptx`) files use MarkItDown and upload as Markdown; CSV files become Markdown tables. Source-file SHA-256 checksums detect changes, including binary documents. `metadata_file` appears after first sync; keep it versioned with project. Authenticated session cookies use `$XDG_STATE_HOME/kachex/sessions/`, or `~/.local/state/kachex/sessions/`, and `%LOCALAPPDATA%\\kachex\\sessions` on Windows. POSIX files use mode `0600`; Windows uses account ACLs.
 
 ## Authenticate
 
@@ -80,7 +79,6 @@ import os
 from kachex_sdk import kachexClient
 
 client = kachexClient(
-    "https://your-kachex-api.example",
     email=os.environ["KACHEX_EMAIL"],
     api_key=os.environ["KACHEX_API_KEY"],
 )
@@ -98,7 +96,7 @@ through `client.get_workspace_id("ALL")` or `"ALL_SHARED"`. Sync/upload/delete
 require selected-workspace read/write keys. Chat access uses a separate API-key
 permission and remains limited to its workspace scope. See the standalone
 `kachex-sdk` project for Python chat usage. API key requests reject redirects
-to avoid forwarding credentials; configure final API URL.
+to avoid forwarding credentials.
 
 ### Browser session
 
@@ -108,17 +106,13 @@ to avoid forwarding credentials; configure final API URL.
 kachex --settings kachex.settings.json auth
 ```
 
-`--website-url` defaults to `https://kachex.com`; pass it for self-hosted or local
-websites, e.g. `--website-url http://localhost:4200`.
-
 Website performs login, Turnstile, and MFA. CLI receives a one-time handoff code,
 exchanges it for normal `kachex_token` cookie, and never receives browser cookie
-contents. Set `KACHEX_WEBSITE_URL` to avoid passing `--website-url`.
+contents.
 
 Stored auth cookies do not trigger Turnstile: authenticated commands call
 `/api/v1/workspace`, not `/api/auth/login`. Expired or rejected cookies require
-`kachex auth` again. CLI authorization cookies last 90 days by default; server
-operators can override this with `JWT_CLI_EXPIRATION_MS`.
+`kachex auth` again. CLI authorization cookies last 90 days.
 
 ## Sync Directory
 
@@ -237,8 +231,8 @@ kachex --settings kachex.settings.json teardown
 ```python
 from kachex_sdk import DocumentMetadata, kachexClient
 
-client = kachexClient("https://api.kachex.com")
-client.login_from_browser("https://kachex.com")
+client = kachexClient()
+client.login_from_browser()
 metadata = DocumentMetadata.load("kachex.metadata.json")
 workspace_id = client.get_workspace_id("default")
 document_id = client.upload_text_document("README.md", workspace_id=workspace_id)
