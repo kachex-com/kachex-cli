@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: kachex-cli
+Version: 0.1.0
+Summary: Python command-line interface for indexing websites and synchronizing kachex documents
+License: MIT
+Requires-Python: >=3.11
+Requires-Dist: pypdf>=5
+Requires-Dist: markitdown[docx,pptx,xlsx]>=0.1.2
+Provides-Extra: browser
+Requires-Dist: playwright>=1.48; extra == "browser"

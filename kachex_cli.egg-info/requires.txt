@@ -1,0 +1,5 @@
+pypdf>=5
+markitdown[docx,pptx,xlsx]>=0.1.2
+
+[browser]
+playwright>=1.48

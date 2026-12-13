@@ -1,0 +1,481 @@
+{
+  "documents": {
+    "/home/daniel/Workspace/kachex/crawled/_layout/footer.md": {
+      "checksum": "b2be3d915ab350639e0be03de43493aebfb90b17e67341c0bf4c9c4095c2ffac",
+      "id": "01a26bb2-86e9-72e0-932f-0047bd2da84d",
+      "name": "footer.md",
+      "remote_checksum": "b2be3d915ab350639e0be03de43493aebfb90b17e67341c0bf4c9c4095c2ffac",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/_layout/header.md": {
+      "checksum": "85c695c336b8785fc52a8adfda55ba69ba01b8dfe17ec11f407b41ba9f3d4e3f",
+      "id": "01a26bb2-8f7f-779f-ac71-6d880f8d94b5",
+      "name": "header.md",
+      "remote_checksum": "85c695c336b8785fc52a8adfda55ba69ba01b8dfe17ec11f407b41ba9f3d4e3f",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/_layout/navigation.md": {
+      "checksum": "a600285f87fb3ec2c34ad26a77ecefbe72b0d8abf9ecaf4a7d01a1709b0fc737",
+      "id": "01a26bb2-9817-7992-b8b1-743452610a70",
+      "name": "navigation.md",
+      "remote_checksum": "a600285f87fb3ec2c34ad26a77ecefbe72b0d8abf9ecaf4a7d01a1709b0fc737",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/chat.md": {
+      "checksum": "1fbe1bec7c765c870930c2c9f178bbf61ff1a246dfdd3c795f4c4f80e1b02319",
+      "id": "01a26bb2-9b29-7dc6-b20f-b15bd79a8a43",
+      "name": "chat.md",
+      "remote_checksum": "1fbe1bec7c765c870930c2c9f178bbf61ff1a246dfdd3c795f4c4f80e1b02319",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs.md": {
+      "checksum": "75c6169af3633ace7d5752e684b35398fbf22e85819c2114626fb3cd74687fc8",
+      "id": "01a26bb3-73a6-7c15-8539-b1a6a4a58985",
+      "name": "docs.md",
+      "remote_checksum": "75c6169af3633ace7d5752e684b35398fbf22e85819c2114626fb3cd74687fc8",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-authentication.md": {
+      "checksum": "156c4ae97feaef71e45e93c8839acdb071c101aca810dcbad9dec75c0a78d811",
+      "id": "01a26bb2-a038-75c4-9ae0-12e15aa34991",
+      "name": "cli-authentication.md",
+      "remote_checksum": "156c4ae97feaef71e45e93c8839acdb071c101aca810dcbad9dec75c0a78d811",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-ci.md": {
+      "checksum": "bf45aff5be448cd7e23fa6a30dd0c5b12a57013a8ec2eb4ceebe04075ea18cc3",
+      "id": "01a26bb2-a2a2-7e8d-8b09-af182a319179",
+      "name": "cli-ci.md",
+      "remote_checksum": "bf45aff5be448cd7e23fa6a30dd0c5b12a57013a8ec2eb4ceebe04075ea18cc3",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-installation.md": {
+      "checksum": "f5b10e58ef15512f90f6e0d9f5d68dc37914b81ed66d3e9d82df494e84f2148b",
+      "id": "01a26bb2-a631-778b-94ec-b6ce2812cd68",
+      "name": "cli-installation.md",
+      "remote_checksum": "f5b10e58ef15512f90f6e0d9f5d68dc37914b81ed66d3e9d82df494e84f2148b",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-overview.md": {
+      "checksum": "f11e6bf2a2a54f44d9a5401892c98c5984465248862842ebe10123ce2bdf8b7b",
+      "id": "01a26bb2-c3a7-7d0e-8111-2b8b09012c23",
+      "name": "cli-overview.md",
+      "remote_checksum": "f11e6bf2a2a54f44d9a5401892c98c5984465248862842ebe10123ce2bdf8b7b",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-sharepoint.md": {
+      "checksum": "56845e3005eaee05d16e33c8e7d7d49ee130f2d3216121b390b1de3bcc2a0dbd",
+      "id": "01a26bb2-c77e-7ecf-830b-f636128a6c41",
+      "name": "cli-sharepoint.md",
+      "remote_checksum": "56845e3005eaee05d16e33c8e7d7d49ee130f2d3216121b390b1de3bcc2a0dbd",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-synchronisation.md": {
+      "checksum": "867c72a2a7017a03432383d500df9e8f35fbc42013233e9873a5ecc6230b164f",
+      "id": "01a26bb2-cd5d-7555-92be-94c92aed0c92",
+      "name": "cli-synchronisation.md",
+      "remote_checksum": "867c72a2a7017a03432383d500df9e8f35fbc42013233e9873a5ecc6230b164f",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-teardown.md": {
+      "checksum": "748dc6fdcc2541c07082235a14ee277e608e524eda50d4e9ea6c22bb9ed47bc5",
+      "id": "01a26bb2-cf99-73d5-a666-d50f2edb0e04",
+      "name": "cli-teardown.md",
+      "remote_checksum": "748dc6fdcc2541c07082235a14ee277e608e524eda50d4e9ea6c22bb9ed47bc5",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/cli-web-crawler.md": {
+      "checksum": "8f735ad0571e78bfd0533b3e63b3245fc01f4e2bedece783031eb3e393b4359a",
+      "id": "01a26bb2-dfb4-7fe3-8ba9-ba5a6e569cf6",
+      "name": "cli-web-crawler.md",
+      "remote_checksum": "8f735ad0571e78bfd0533b3e63b3245fc01f4e2bedece783031eb3e393b4359a",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/enterprise-sso-domains.md": {
+      "checksum": "69c9e3db0b01f18e68fc09385c6ea30b0b5e7d89d5f08cdc91a1ca72c2c2984e",
+      "id": "01a26bb2-e1ed-72f5-9ff3-2dad33c50797",
+      "name": "enterprise-sso-domains.md",
+      "remote_checksum": "69c9e3db0b01f18e68fc09385c6ea30b0b5e7d89d5f08cdc91a1ca72c2c2984e",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/enterprise-sso-enforcement.md": {
+      "checksum": "a4d23456fe9e711a0b3376e5d99d3c25bc1d3c0f1ad1dfe4c941fac20860cb6d",
+      "id": "01a26bb2-e4d5-7625-92ce-2fc23402cc8f",
+      "name": "enterprise-sso-enforcement.md",
+      "remote_checksum": "a4d23456fe9e711a0b3376e5d99d3c25bc1d3c0f1ad1dfe4c941fac20860cb6d",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/enterprise-sso-overview.md": {
+      "checksum": "23b0615d04031e17f9b1485ab6ab3ffd8b9519313afbe979dfe3414855ad8d5b",
+      "id": "01a26bb2-e731-7820-9d42-6224bb906dbc",
+      "name": "enterprise-sso-overview.md",
+      "remote_checksum": "23b0615d04031e17f9b1485ab6ab3ffd8b9519313afbe979dfe3414855ad8d5b",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/enterprise-sso-provider.md": {
+      "checksum": "f7a2851d049b13b4f7867b94eeba0ea60bf9db2eff88f8c4b26071e0a08b2277",
+      "id": "01a26bb2-ea4f-7b23-b943-bf3a04795b93",
+      "name": "enterprise-sso-provider.md",
+      "remote_checksum": "f7a2851d049b13b4f7867b94eeba0ea60bf9db2eff88f8c4b26071e0a08b2277",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fchat-widget.md": {
+      "checksum": "7ea3da5b01e7ddff70cf1005e3a5a8c9132fdfbf694d0e6369912b18b2c17f47",
+      "id": "01a26bb2-ecf1-75b9-b8d1-cd60c0491c36",
+      "name": "integrations%2Fchat-widget.md",
+      "remote_checksum": "7ea3da5b01e7ddff70cf1005e3a5a8c9132fdfbf694d0e6369912b18b2c17f47",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fchatgpt.md": {
+      "checksum": "46912cd3a358b175e6a38458fb586d7e987cd05c7e9388bfa398b008e750f2b7",
+      "id": "01a26bb2-f047-7d6d-978e-0d57ffdad8da",
+      "name": "integrations%2Fchatgpt.md",
+      "remote_checksum": "46912cd3a358b175e6a38458fb586d7e987cd05c7e9388bfa398b008e750f2b7",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fclaude.md": {
+      "checksum": "40a41fc8408bb759da66e2cd8ccb6dae98c8914934d6005023cbbdcd79f6a3ce",
+      "id": "01a26bb2-f356-7a14-bf68-7ac90798119e",
+      "name": "integrations%2Fclaude.md",
+      "remote_checksum": "40a41fc8408bb759da66e2cd8ccb6dae98c8914934d6005023cbbdcd79f6a3ce",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fgithub.md": {
+      "checksum": "c970e74156e11b3832450dfb3f0d43cdb4d77d12a64f3bdb33371882091a62b9",
+      "id": "01a26bb2-f713-7548-9b5d-db4fe2c74529",
+      "name": "integrations%2Fgithub.md",
+      "remote_checksum": "c970e74156e11b3832450dfb3f0d43cdb4d77d12a64f3bdb33371882091a62b9",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fgitlab.md": {
+      "checksum": "a123eed6795d18120eb3063f8561297e0be80cb6f8b0cc67d2e7b98d5f0ed4e2",
+      "id": "01a26bb2-fbf4-75f7-9861-6c5465505103",
+      "name": "integrations%2Fgitlab.md",
+      "remote_checksum": "a123eed6795d18120eb3063f8561297e0be80cb6f8b0cc67d2e7b98d5f0ed4e2",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fhosted-chat.md": {
+      "checksum": "d7030098034fb96490255b27d825a87c26dcd13831b575d0fb41324ad7e2d507",
+      "id": "01a26bb2-fdd4-754f-adbd-d8298b26460c",
+      "name": "integrations%2Fhosted-chat.md",
+      "remote_checksum": "d7030098034fb96490255b27d825a87c26dcd13831b575d0fb41324ad7e2d507",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fkachex.md": {
+      "checksum": "a58b9b5d50ba7b59c27710d3c4dc96407f30ece41a208a16118d23cc66e4fead",
+      "id": "01a26bb3-036d-7fe8-8947-b65131a41cd9",
+      "name": "integrations%2Fkachex.md",
+      "remote_checksum": "a58b9b5d50ba7b59c27710d3c4dc96407f30ece41a208a16118d23cc66e4fead",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fn8n.md": {
+      "checksum": "687568d4389674c359f0cd29e2980f6b7db394161df3d1c38edbfbde9872c825",
+      "id": "01a26bb3-081f-79dc-89a6-7f581171e763",
+      "name": "integrations%2Fn8n.md",
+      "remote_checksum": "687568d4389674c359f0cd29e2980f6b7db394161df3d1c38edbfbde9872c825",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fnotion.md": {
+      "checksum": "25684a5ce5e61ef1988706215574235b9998ad0feedc079b329edad9a061fd24",
+      "id": "01a26bb3-0be9-7f3e-8029-68db1c69b845",
+      "name": "integrations%2Fnotion.md",
+      "remote_checksum": "25684a5ce5e61ef1988706215574235b9998ad0feedc079b329edad9a061fd24",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/integrations%2Fsharepoint.md": {
+      "checksum": "504b93e1679697b51b91f1103af0ec251714a04e3b140da3910918ce4d47a3b3",
+      "id": "01a26bb3-1005-7175-a526-5c79e60e83d1",
+      "name": "integrations%2Fsharepoint.md",
+      "remote_checksum": "504b93e1679697b51b91f1103af0ec251714a04e3b140da3910918ce4d47a3b3",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/interfaces%2Fchat-widget.md": {
+      "checksum": "ffc4d93c3af280b1458074035634f11a313c47c407b8decb04a71263e8d7ed0e",
+      "id": "01a26bb3-11f7-7a0e-90db-41cb22e7dd7b",
+      "name": "interfaces%2Fchat-widget.md",
+      "remote_checksum": "ffc4d93c3af280b1458074035634f11a313c47c407b8decb04a71263e8d7ed0e",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/interfaces%2Fchatgpt.md": {
+      "checksum": "37af12984276c0f5821241830b6fa5c220de8c338ca119c905433e13ff14ec6a",
+      "id": "01a26bb3-1a1a-7fec-9d45-a9907a72cbcc",
+      "name": "interfaces%2Fchatgpt.md",
+      "remote_checksum": "37af12984276c0f5821241830b6fa5c220de8c338ca119c905433e13ff14ec6a",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/interfaces%2Fclaude.md": {
+      "checksum": "3915358385c170eed42fed536227d106d6567b1ac1bd5a9018a6cfcc17a73402",
+      "id": "01a26bb3-1cfa-7247-b5cc-7c2c4dfd4d6d",
+      "name": "interfaces%2Fclaude.md",
+      "remote_checksum": "3915358385c170eed42fed536227d106d6567b1ac1bd5a9018a6cfcc17a73402",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/interfaces%2Ffindernis.md": {
+      "checksum": "37129ee6ba95a8d5af43f16cf138adb546fc7dd902b459985fe725e815d9156c",
+      "id": "01a26bb3-20a4-7314-8b1f-ab86742bbbc1",
+      "name": "interfaces%2Ffindernis.md",
+      "remote_checksum": "37129ee6ba95a8d5af43f16cf138adb546fc7dd902b459985fe725e815d9156c",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/interfaces%2Fn8n.md": {
+      "checksum": "3636565e9d3d6a725b5613fbaef2c5412180b16e996dd75b607b8e1e464e64e0",
+      "id": "01a26bb3-22f0-76d9-b012-41656b344c66",
+      "name": "interfaces%2Fn8n.md",
+      "remote_checksum": "3636565e9d3d6a725b5613fbaef2c5412180b16e996dd75b607b8e1e464e64e0",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/mcp-authentication.md": {
+      "checksum": "57065714fb629533239caeb05b024bdf95996c7858940e9b7dfd31136c4dfeb3",
+      "id": "01a26bb3-323d-72bb-b65d-36a2a6465dc3",
+      "name": "mcp-authentication.md",
+      "remote_checksum": "57065714fb629533239caeb05b024bdf95996c7858940e9b7dfd31136c4dfeb3",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/mcp-configuration.md": {
+      "checksum": "4b58ac8d8cd2a7b07fbb129ddb387794e0feedf2da15480a18821f61e084ce14",
+      "id": "01a26bb3-5cea-7554-8c01-12e7e1fc8b6c",
+      "name": "mcp-configuration.md",
+      "remote_checksum": "4b58ac8d8cd2a7b07fbb129ddb387794e0feedf2da15480a18821f61e084ce14",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/mcp-overview.md": {
+      "checksum": "95d0b18840b1b4d55802a54a7970614ed7f04f353ba92b3934401c248847924f",
+      "id": "01a26bb3-5fd2-7c8d-8a6d-720e0580a192",
+      "name": "mcp-overview.md",
+      "remote_checksum": "95d0b18840b1b4d55802a54a7970614ed7f04f353ba92b3934401c248847924f",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/mcp-tools.md": {
+      "checksum": "42a4f8d2439491e3037873e4e98c27dd4a2eba265bf8bfcf415458166399a3d6",
+      "id": "01a26bb3-66e3-7db1-85b9-0c199395fb88",
+      "name": "mcp-tools.md",
+      "remote_checksum": "42a4f8d2439491e3037873e4e98c27dd4a2eba265bf8bfcf415458166399a3d6",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/sdk-authentication.md": {
+      "checksum": "cd080badd6490f3f32c9e6588fc9d23fe9992ebcb95045d04dd504f97acc447c",
+      "id": "01a26bb3-6b05-72e6-abb3-bb15e7e461de",
+      "name": "sdk-authentication.md",
+      "remote_checksum": "cd080badd6490f3f32c9e6588fc9d23fe9992ebcb95045d04dd504f97acc447c",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/sdk-chat.md": {
+      "checksum": "423a2d5def799b5cafaa16dd4a6bd8888f260873c622b0d1dbddd155b8fe495b",
+      "id": "01a26bb3-6cec-7b2b-9bff-731cc489c074",
+      "name": "sdk-chat.md",
+      "remote_checksum": "423a2d5def799b5cafaa16dd4a6bd8888f260873c622b0d1dbddd155b8fe495b",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/sdk-installation.md": {
+      "checksum": "99407c40bb27894ac4bc7a5c1775996907af047f92cb89e0139dde55e9246148",
+      "id": "01a26bb3-6f14-79a4-9087-131d3c4a63a3",
+      "name": "sdk-installation.md",
+      "remote_checksum": "99407c40bb27894ac4bc7a5c1775996907af047f92cb89e0139dde55e9246148",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/docs/sdk-overview.md": {
+      "checksum": "c71922d875fadcbd6c6b8d9ba26dfe0f03ea07e71c218b355b9c29d538ca87a8",
+      "id": "01a26bb3-7125-739d-b59a-0fd9a9e3dfe4",
+      "name": "sdk-overview.md",
+      "remote_checksum": "c71922d875fadcbd6c6b8d9ba26dfe0f03ea07e71c218b355b9c29d538ca87a8",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/dpa.md": {
+      "checksum": "ac7212b707604f65821a6f9dc05357b25a2fa219f9d34886956cc33b2ad904db",
+      "id": "01a26bb3-76d8-7db3-9690-2205502eb898",
+      "name": "dpa.md",
+      "remote_checksum": "ac7212b707604f65821a6f9dc05357b25a2fa219f9d34886956cc33b2ad904db",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/forgot-password.md": {
+      "checksum": "282dea02a40878a94326e2aeb50c9f37c0903af96cfb26b45e3bd6fd8e2fa27c",
+      "id": "01a26bb3-7a7d-7519-8393-b66ebbe73cc2",
+      "name": "forgot-password.md",
+      "remote_checksum": "282dea02a40878a94326e2aeb50c9f37c0903af96cfb26b45e3bd6fd8e2fa27c",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/imprint.md": {
+      "checksum": "48d4227bb28b28a0017020656fc6f35f749be4448416c5415997bd05232c8326",
+      "id": "01a26bb3-7caf-74b0-8935-3fddc0dbc106",
+      "name": "imprint.md",
+      "remote_checksum": "48d4227bb28b28a0017020656fc6f35f749be4448416c5415997bd05232c8326",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/index.md": {
+      "checksum": "d51e1edcd5e1d6adc81717723d3c5d4c46545628ff4dd184f41362f0c30a154d",
+      "id": "01a26bb3-7ec5-7920-89f8-8650d6897c16",
+      "name": "index.md",
+      "remote_checksum": "d51e1edcd5e1d6adc81717723d3c5d4c46545628ff4dd184f41362f0c30a154d",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/login.md": {
+      "checksum": "fee1a526dfc267e0b0328de108332f2dd119adb6d84de71cbb7e06c3cb252caf",
+      "id": "01a26bb3-84d6-7ab4-aa99-668a0aad43e0",
+      "name": "login.md",
+      "remote_checksum": "fee1a526dfc267e0b0328de108332f2dd119adb6d84de71cbb7e06c3cb252caf",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/login/sso.md": {
+      "checksum": "542dd37928af0d53989289c8f56d73f57e757d8bbaa63e421e81cbb11c5b13d0",
+      "id": "01a26bb3-827b-7352-a79a-534af0b2d3e9",
+      "name": "sso.md",
+      "remote_checksum": "542dd37928af0d53989289c8f56d73f57e757d8bbaa63e421e81cbb11c5b13d0",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/pricing.md": {
+      "checksum": "3d1f3e0204bcb42920e95600ddbc1ba9215f259be5d55a130f0fc3bdd272d650",
+      "id": "01a26bb3-a48a-7b86-8ef9-762928b5b3f4",
+      "name": "pricing.md",
+      "remote_checksum": "3d1f3e0204bcb42920e95600ddbc1ba9215f259be5d55a130f0fc3bdd272d650",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/privacy.md": {
+      "checksum": "0acef58eccae795448affc408687d12dce862cb09cf4ef52b2b3946d613f46cd",
+      "id": "01a26bb3-a7b1-7e58-87c0-8d3d5fed8800",
+      "name": "privacy.md",
+      "remote_checksum": "0acef58eccae795448affc408687d12dce862cb09cf4ef52b2b3946d613f46cd",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources.md": {
+      "checksum": "f0945816903941e418a0347643c8e7b910678a32b30a24476415e83f867ddee1",
+      "id": "01a26bb3-dab8-7a6f-b649-d78d6f866e14",
+      "name": "resources.md",
+      "remote_checksum": "f0945816903941e418a0347643c8e7b910678a32b30a24476415e83f867ddee1",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/add-answers-to-your-python-app.md": {
+      "checksum": "4aec976014b4a5fa2ab371f197a22f5bd60db1af0cb027e70578ad2faddaf684",
+      "id": "01a26bb3-aa9a-7290-870b-f3f0db315673",
+      "name": "add-answers-to-your-python-app.md",
+      "remote_checksum": "4aec976014b4a5fa2ab371f197a22f5bd60db1af0cb027e70578ad2faddaf684",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/answer-team-questions-from-internal-docs.md": {
+      "checksum": "7072531cf4bdacfbffc27f64939b0874a15f29599913c0ea43147529cd2112c7",
+      "id": "01a26bb3-ae0c-7329-b58b-c440bc01cd3f",
+      "name": "answer-team-questions-from-internal-docs.md",
+      "remote_checksum": "7072531cf4bdacfbffc27f64939b0874a15f29599913c0ea43147529cd2112c7",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/customer-self-service-on-your-website.md": {
+      "checksum": "da0d92e2e22aa31418caaaf9dc8b02109b4fbd9a425e075c0a9fcc3c3c9905c3",
+      "id": "01a26bb3-b084-7e77-a1b4-9470d877840a",
+      "name": "customer-self-service-on-your-website.md",
+      "remote_checksum": "da0d92e2e22aa31418caaaf9dc8b02109b4fbd9a425e075c0a9fcc3c3c9905c3",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/findernis-flavored-markdown.md": {
+      "checksum": "5c424fccb5fd72fb51b746685feade6e4a3b28a3ea32992d4a103441b6042473",
+      "id": "01a26bb3-b388-7018-9566-9f6c12389a39",
+      "name": "findernis-flavored-markdown.md",
+      "remote_checksum": "5c424fccb5fd72fb51b746685feade6e4a3b28a3ea32992d4a103441b6042473",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/how-to-use-findernis.md": {
+      "checksum": "bbc38a27aabcca348c3e1e0fd2b0ff93fbe9d1bee8e40d35b0b6479e4c60ede9",
+      "id": "01a26bb3-b69f-737e-9b32-d948de0d797c",
+      "name": "how-to-use-findernis.md",
+      "remote_checksum": "bbc38a27aabcca348c3e1e0fd2b0ff93fbe9d1bee8e40d35b0b6479e4c60ede9",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/how-to-use-kachex.md": {
+      "checksum": "bbc38a27aabcca348c3e1e0fd2b0ff93fbe9d1bee8e40d35b0b6479e4c60ede9",
+      "id": "01a26bb3-b8b0-7c69-a267-b3881d107017",
+      "name": "how-to-use-kachex.md",
+      "remote_checksum": "bbc38a27aabcca348c3e1e0fd2b0ff93fbe9d1bee8e40d35b0b6479e4c60ede9",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/kachex-flavored-markdown.md": {
+      "checksum": "5c424fccb5fd72fb51b746685feade6e4a3b28a3ea32992d4a103441b6042473",
+      "id": "01a26bb3-bc57-7a64-b70f-963fb1c41c66",
+      "name": "kachex-flavored-markdown.md",
+      "remote_checksum": "5c424fccb5fd72fb51b746685feade6e4a3b28a3ea32992d4a103441b6042473",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/reuse-website-content-for-ai-help.md": {
+      "checksum": "d992407b5a32e8179a751eb2d1aaa4eacdc40a1f7afd108f30eec816d107b9b4",
+      "id": "01a26bb3-bebd-78b6-96a3-f59aac56c719",
+      "name": "reuse-website-content-for-ai-help.md",
+      "remote_checksum": "d992407b5a32e8179a751eb2d1aaa4eacdc40a1f7afd108f30eec816d107b9b4",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/sync-docs-from-repository-or-sharepoint.md": {
+      "checksum": "8c05166913d9d3e79d6b5aea9294159fe382009988425e66fb01db60e554b726",
+      "id": "01a26bb3-c09a-735d-af84-a220be416a4f",
+      "name": "sync-docs-from-repository-or-sharepoint.md",
+      "remote_checksum": "8c05166913d9d3e79d6b5aea9294159fe382009988425e66fb01db60e554b726",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/turn-useful-chats-into-reusable-notes.md": {
+      "checksum": "b3c7cf81a2e5318a8b960fee07bfcce3f1159e69428b9123fb395abf2e251212",
+      "id": "01a26bb3-c2d6-721f-8366-3db592910361",
+      "name": "turn-useful-chats-into-reusable-notes.md",
+      "remote_checksum": "b3c7cf81a2e5318a8b960fee07bfcce3f1159e69428b9123fb395abf2e251212",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/use-findernis-from-your-coding-agent.md": {
+      "checksum": "464a10fffd00216b4724a9bd454fcb1f2ae688eed1a7c237f96e47c13d941d36",
+      "id": "01a26bb3-c5cb-79b4-a084-863c6a42b26c",
+      "name": "use-findernis-from-your-coding-agent.md",
+      "remote_checksum": "464a10fffd00216b4724a9bd454fcb1f2ae688eed1a7c237f96e47c13d941d36",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/use-kachex-from-your-coding-agent.md": {
+      "checksum": "464a10fffd00216b4724a9bd454fcb1f2ae688eed1a7c237f96e47c13d941d36",
+      "id": "01a26bb3-cae1-7902-b8f9-eb228a4fc39d",
+      "name": "use-kachex-from-your-coding-agent.md",
+      "remote_checksum": "464a10fffd00216b4724a9bd454fcb1f2ae688eed1a7c237f96e47c13d941d36",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/why-we-built-findernis.md": {
+      "checksum": "037f4dc935320bf386ed2c178c87cc3b9d5f47123b6d8fb3dc01129dcc4b57d1",
+      "id": "01a26bb3-ce40-7799-9f3e-a0f613261d4a",
+      "name": "why-we-built-findernis.md",
+      "remote_checksum": "037f4dc935320bf386ed2c178c87cc3b9d5f47123b6d8fb3dc01129dcc4b57d1",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/why-we-built-kachex.md": {
+      "checksum": "037f4dc935320bf386ed2c178c87cc3b9d5f47123b6d8fb3dc01129dcc4b57d1",
+      "id": "01a26bb3-d041-7423-adb4-1ae6c6420462",
+      "name": "why-we-built-kachex.md",
+      "remote_checksum": "037f4dc935320bf386ed2c178c87cc3b9d5f47123b6d8fb3dc01129dcc4b57d1",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/workspace-indexing.md": {
+      "checksum": "666c30943e07a6fac82a6c50136e0ce60786aa15bd9e8045a44ddfde5ddac4bb",
+      "id": "01a26bb3-d28d-7147-baa9-55b85be8c415",
+      "name": "workspace-indexing.md",
+      "remote_checksum": "666c30943e07a6fac82a6c50136e0ce60786aa15bd9e8045a44ddfde5ddac4bb",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/resources/write-documents-ai-can-answer-from.md": {
+      "checksum": "8bd6aff5423312bdf5856c9d902da6545062e2b2f4cbf1e3ff90a8aead0771ae",
+      "id": "01a26bb3-d764-7ce0-9382-a47631b4b213",
+      "name": "write-documents-ai-can-answer-from.md",
+      "remote_checksum": "8bd6aff5423312bdf5856c9d902da6545062e2b2f4cbf1e3ff90a8aead0771ae",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/signup.md": {
+      "checksum": "d847b00efdbe4f5a4941d16587a19be06487958fc324e07338ea36dc413e6bb5",
+      "id": "01a26bb3-defa-713b-befe-dbbcdb943e86",
+      "name": "signup.md",
+      "remote_checksum": "d847b00efdbe4f5a4941d16587a19be06487958fc324e07338ea36dc413e6bb5",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/terms.md": {
+      "checksum": "7c13697100e9e7e708149b21b6dfe33f3e061712ec5de8b8d9d0a1b7dd592363",
+      "id": "01a26bb3-e1da-7519-849a-0de6b369716b",
+      "name": "terms.md",
+      "remote_checksum": "7c13697100e9e7e708149b21b6dfe33f3e061712ec5de8b8d9d0a1b7dd592363",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    },
+    "/home/daniel/Workspace/kachex/crawled/withdrawal-policy.md": {
+      "checksum": "480c45f73fa5ffd9619ceb9500107e5a25fee18c016a308aeafd5765ddc12068",
+      "id": "01a26bb3-e464-7119-8903-f75943614587",
+      "name": "withdrawal-policy.md",
+      "remote_checksum": "480c45f73fa5ffd9619ceb9500107e5a25fee18c016a308aeafd5765ddc12068",
+      "workspace_id": "01a26bb0-ca6b-7102-a40c-eb1622ea1c1a"
+    }
+  },
+  "version": 1
+}

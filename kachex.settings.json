@@ -1,0 +1,9 @@
+{
+  "server_url": "http://localhost:8080",
+  "workspace_name": "default",
+  "document_root": "docs",
+  "document_endings": ["md", "txt", "pdf", "docx", "xlsx", "pptx", "csv"],
+  "metadata_file": "kachex.metadata.json",
+  "request_timeout_seconds": 30,
+  "ignored_directories": [".git", ".venv", "node_modules"]
+}

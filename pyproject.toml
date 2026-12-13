@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kachex-cli"
+version = "0.1.0"
+description = "Python command-line interface for indexing websites and synchronizing kachex documents"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["pypdf>=5", "markitdown[docx,pptx,xlsx]>=0.1.2"]
+
+[project.optional-dependencies]
+browser = ["playwright>=1.48"]
+
+[project.scripts]
+kachex = "kachex_sdk.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["kachex_sdk*"]

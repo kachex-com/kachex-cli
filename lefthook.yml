@@ -1,0 +1,4 @@
+pre-commit:
+  commands:
+    cli-tests:
+      run: nix run nixpkgs#python3 -- -m unittest discover -s tests -v
